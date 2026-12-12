@@ -760,3 +760,36 @@ body.dark-mode .zg-search-overlay { background: rgba(0, 0, 0, 0.72); }
 @media (max-width: 980px) {
   .note-bible .post-content { padding-left: 1.75rem; }
 }
+
+// ---------- Sidebars ----------
+// Written in Obsidian as a `> [!sidebar] Title` callout; publish.py turns it
+// into <aside class="post-sidebar">. Styled like Obsidian's callouts ([!tip]
+// etc.): a tinted box in the text column with a coloured title row. A leading
+// emoji in the title becomes .post-sidebar-icon; with none, 💡 is added here.
+.post-content .post-sidebar {
+  --sidebar-rgb: 0, 114, 176;            // the blog's blue (--zg-blue)
+  background: rgba(var(--sidebar-rgb), 0.09);
+  border-left: 4px solid rgb(var(--sidebar-rgb));
+  border-radius: 6px;
+  padding: 0.85rem 1.1rem 0.85rem 1.2rem;
+  margin: 1.4rem 0;
+
+  p { margin-bottom: 0.6em; }
+  > :last-child { margin-bottom: 0; }
+  img { max-width: 100%; }
+}
+body.dark-mode .post-content .post-sidebar {
+  --sidebar-rgb: 87, 184, 236;
+  background: rgba(var(--sidebar-rgb), 0.12);
+}
+
+.post-content .post-sidebar-title {
+  font-weight: 700;
+  color: rgb(var(--sidebar-rgb));
+  margin-bottom: 0.4em;
+}
+.post-content .post-sidebar-title:not(:has(.post-sidebar-icon))::before {
+  content: "💡";
+  margin-right: 0.4em;
+}
+.post-content .post-sidebar-icon { margin-right: 0.1em; }
