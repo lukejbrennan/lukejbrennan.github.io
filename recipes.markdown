@@ -45,11 +45,13 @@ permalink: /recipes/
 <li data-search="roasted butternut squash soup"><a href="https://cookieandkate.com/roasted-butternut-squash-soup/">Roasted Butternut Squash Soup</a></li>
 <li data-search="sausage, potato, and chive breakfast burritos sausage eggs"><a href="https://jenneatsgoood.com/sausage-potato-chive-breakfast-burritos/">Sausage, Potato, and Chive Breakfast Burritos</a> <span class="recipe-protein">sausage, eggs</span></li>
 <li data-search="smashed beef kebab with cucumber yogurt beef"><a href="https://cooking.nytimes.com/recipes/1026425-smashed-beef-kebab-with-cucumber-yogurt">Smashed Beef Kebab With Cucumber Yogurt</a> <span class="recipe-protein">beef</span></li>
+<li data-search="spicy cottage cheese pasta alla vodka"><a href="https://cooking.nytimes.com/recipes/786125287-spicy-cottage-cheese-pasta-alla-vodka">Spicy Cottage Cheese Pasta Alla Vodka</a></li>
 <li data-search="sticky honey glazed salmon with fresh peach salsa salmon"><a href="https://jenneatsgoood.substack.com/p/sticky-honey-glazed-salmon-with-fresh">Sticky Honey Glazed Salmon with Fresh Peach Salsa</a> <span class="recipe-protein">salmon</span></li>
 <li data-search="sticky miso salmon bowl salmon"><a href="https://cooking.nytimes.com/recipes/1025510-sticky-miso-salmon-bowl">Sticky Miso Salmon Bowl</a> <span class="recipe-protein">salmon</span></li>
 <li data-search="stop letting your avocados go bad &amp; make this guacamole, already"><a href="https://www.delish.com/cooking/recipe-ideas/a45570/best-ever-guacamole-recipe/">Stop Letting Your Avocados Go Bad &amp; Make This Guacamole, Already</a></li>
 <li data-search="sushi rice"><a href="/recipes/sushi-rice/">Sushi Rice</a></li>
 <li data-search="thai basil beef beef"><a href="https://www.tiktok.com/@calwillcookit/video/7695893610109226253">Thai Basil Beef</a> <span class="recipe-protein">beef</span></li>
+<li data-search="the perfect smooth"><a href="/recipes/the-perfect-smooth/">The Perfect Smooth</a></li>
 <li data-search="vegan tortellini soup lentils"><a href="https://frommybowl.com/vegan-tortellini-soup/">Vegan Tortellini Soup</a> <span class="recipe-protein">lentils</span></li>
 </ul>
 <p id="recipe-none" hidden>No recipes match.</p>
